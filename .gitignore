@@ -1,0 +1,5 @@
+pdfs/
+site/
+spans.json
+__pycache__/
+.DS_Store
